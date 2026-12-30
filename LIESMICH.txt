@@ -1,0 +1,224 @@
+KEN (Kennzeichen) - KSL-Mod für CarX Drift Racing Online (PC), Version 2.4.1
+
+Stand: Version 2.0.1 läuft im Spiel. Neu in 2.1.0 und noch nicht im Spiel getestet:
+Katalog, neue Sammlung, Multiplikatoren, Behörden aus den USA, Halter getrennt.
+Bricht bauen.bat mit einem Fehler ab, liegt es am Mod, nicht an dir: Fehlertext
+kopieren und beheben lassen.
+
+
+EINRICHTEN
+
+1. KSL installieren: https://github.com/trbflxr/ksl/releases (Windows-Archiv),
+   Inhalt in den CarX-Ordner entpacken, Spiel einmal starten.
+2. Entwicklerrechte holen: im Kino-Discord (https://discord.gg/kinomod) im
+   Kanal #ksl-dev anfragen. Ohne diese Rechte lässt KSL keine eigenen Mods zu.
+3. .NET SDK installieren. In der Eingabeaufforderung:
+   winget install Microsoft.DotNet.SDK.10
+4. bauen.bat doppelklicken. Das Skript sucht CarX, lädt das KSL SDK, baut den
+   Mod und kopiert Kennzeichen.dll nach kino\mods. Zeigt KSL ihn im Spiel nicht
+   an, braucht es die .ksm-Datei aus den nächsten Schritten.
+5. Im Spiel: KSL-Menü, Devtools, den Mod als "Kennzeichen" registrieren und den
+   maykr-Schlüssel erzeugen. Er landet im CarX-Ordner unter kino\dev.
+6. CarX schließen und bauen.bat noch einmal starten. Das Skript holt sich den
+   Schlüssel und legt Kennzeichen.ksm in den Mods-Ordner. Diese Datei kannst du
+   auch weitergeben, den Schlüssel nie.
+
+
+NAME "KEN" IN DER MOD-LISTE
+
+Im Fenster heißt der Mod schon Ken. In der Mod-Liste von KSL steht er so, wie er
+registriert ist. So wird auch dort Ken daraus:
+1. KSL-Menü, Devtools, Kennzeichen, "Rename": Ken eintragen und speichern.
+2. "Generate Maykr key" drücken.
+3. CarX schließen und bauen.bat starten. Es entsteht Ken.ksm, die alte
+   Kennzeichen.ksm verschwindet.
+Sammlung und Positionen bleiben. Sprache, Schalter und Fenstergröße stellst du
+danach einmal neu ein. Mach das am besten, bevor du den Mod weitergibst: Teilen
+klappt nur, wenn alle denselben Mod-Namen haben.
+
+
+IM SPIEL
+
+Drück F7, oder öffne das KSL-Menü, wähl den Mod und drück auf "Fenster
+öffnen". Die Taste kannst du in den KSL-Einstellungen ändern. Das Fenster lässt
+sich oben anfassen und verschieben.
+
+Erstellen               Deutschland, Russland oder USA wählen, die Art, Ort
+                        suchen, Buchstaben und Zahl eintippen. "Freier Text"
+                        für eigene Wörter.
+Lotterie                Katalog: Land anklicken, auf Wunsch einen Ort wählen und
+                        ziehen, mit Seltenheit und Preis.
+                        Siehe "Lotterie und Sperren".
+Sammlung                Gespeicherte Kennzeichen als kleine Bilder, mit Suche.
+                        Anklicken, dann anbringen oder löschen. Gelb ist in der
+                        Lotterie gezogen, türkis selbst erstellt.
+Position                Vorne und hinten getrennt:
+                        - Form: einzeilig oder zweizeilig
+                        - Länge deutscher Schilder: 240 bis 520 mm, zweizeilig
+                          220 bis 340 mm. "Kurz" macht es so kurz wie möglich.
+                        - seitlich, Höhe, Abstand, Neigung, Schwenken, Drehen,
+                          Größe, an oder aus
+Halter                  Kennzeichenhalter: schwarz, Carbon, Chrom, eigene oder
+                        keiner, vorne und hinten getrennt.
+3D-Modelle              Eigene 3D-Schilder, siehe unten. In der 3D-Ansicht
+                        dreht Ziehen mit der Maus, das Mausrad zoomt.
+Einstellungen           Sprache (Deutsch, Englisch, Russisch), Teilen mit
+                        Mitspielern, Schilder und TÜV-Plakette an oder aus,
+                        Selbstleuchtend, Fenstergröße (geht auch am Eck unten rechts). Beim ersten Start nimmt
+                        der Mod die Sprache von Windows. Orte und Länder findet
+                        die Suche in allen drei Sprachen.
+
+Hat ein russisches Kennzeichen eine besondere Buchstabenserie, zum Beispiel AMP
+in Moskau, steht dabei, welcher Behörde sie zugeschrieben wird. Der Preis steigt
+mit. Das gilt in der Lotterie und bei selbst erstellten Kennzeichen.
+
+Info                    Wer den Mod gemacht hat.
+
+Arten Deutschland: Normal, Saison, Polizei/THW/Behörden, Bundeswehr, Diplomaten, Rot
+(Händler und Oldtimer), Grün (steuerfrei).
+Arten Russland: Normal, Taxi und Bus (gelb), Polizei (blau), Militär (schwarz),
+Diplomaten (rot).
+USA: alle 50 Staaten und Washington, D.C., aktuelle Schilder, normale Nummern und
+freier Text bis 7 Zeichen. Ein Format, 30 x 15 cm. In 22 Staaten gibt es vorne kein
+Schild; unter "Position" lässt es sich trotzdem einschalten.
+
+Zweizeilig ist in Russland das Schild 290 x 170 mm für japanische und
+amerikanische Autos. Kennzeichen, Form und Position merkt sich der Mod für jedes
+Auto einzeln. Die Daten liegen im KSL-Config-Ordner unter "Kennzeichen".
+
+
+LOTTERIE UND SPERREN
+
+Grau    60 %    nichts Besonderes
+Grün    24 %    schon etwas
+Blau    10,5 %  eher selten
+Lila     4 %    selten
+Gold     1 %    sehr selten
+Rot      0,5 %  illegal: gibt es in echt nicht
+
+Kennzeichen mit nur einem Buchstaben und einer Ziffer, etwa DO-A 1, kommen nur
+aus der Lotterie: in großen Städten gold, sonst lila. Illegale kommen auch nur
+von dort. Beide lassen sich anbringen, speichern und mit Mitspielern teilen.
+
+Gesperrte und reservierte Kombinationen stehen in Resources\sperren_de.txt, je
+Bundesland und Stadt. Eine amtliche Liste für alle Städte gibt es nicht; fehlt
+eine Stadt, ergänz dort eine Zeile und bau neu. Zahlencodes wie 88 oder HH 88
+zieht die Lotterie nie, auch nicht als illegale Kennzeichen. 888 und 8888 zieht
+sie, wo sie erlaubt sind.
+
+Russland, rot: die Zahl 000 und kyrillische Buchstaben, die es auf Schildern nicht
+gibt. USA, rot: Buchstaben, die der Staat auslässt, und abgelehnte Wörter. USA,
+lila und gold: US-Regierung, Diplomaten, Kapitolpolizei. Die gibt es nur hier.
+
+Preis-Multiplikator:
+Wort aus Ort und Buchstaben (BM-W, G-TI) oder russisches Wort    mal 3
+Automodell oder Motor (GT 3, AE 86)                              mal 2,5
+russische Behörden-Serie (AMP, EKX)                              mal 1,5
+gleiche Buchstaben: zwei mal 1,5, drei mal 2
+gleiche Zahlen: zwei mal 1,5, drei mal 2, vier mal 3
+Zahlen der Reihe nach: 123 mal 1,5, 1234 mal 2, auch rückwärts
+Zweierschritte: 246 mal 1,3, 2468 oder 1357 mal 1,7, auch rückwärts
+glatte Zahl: 500 mal 1,2, 3000 mal 1,5
+Zahl spiegelt sich: 121 mal 1,3, 1221 mal 1,5
+sieht aus wie ein Jahr, 1900 bis 2029                            mal 1,3
+alles sieht gleich aus (BB 888, OO 000)                          noch mal 2
+Die Wörter stehen in Resources\kombis_de.txt und woerter_ru.txt.
+
+
+TÜV UND US-ZULASSUNG
+
+Ab dem Monat, in dem du ein Kennzeichen anbringst oder speicherst, gilt der TÜV
+zwei Jahre. Der Ablaufmonat steht auf der Plakette oben, die Farbe passt zum
+Jahr. Bei den meisten US-Schildern kleben hinten Monat und Jahr der Zulassung, sie gilt ein
+Jahr. In Texas und New York klebt er an der Scheibe, deshalb fehlt er am Schild.
+
+
+MIT MITSPIELERN
+
+Wer online im selben Raum ist und den Mod auch hat, sieht dein Kennzeichen an
+deinem Auto und du seins. Dafür brauchen beide dieselbe .ksm-Datei und die
+KSL-Erweiterung KSL.CarX (KSL-Menü, Mod DB). In den Einstellungen steht, wie
+viele Mitspieler gerade ein Kennzeichen zeigen; dort lässt sich das Teilen auch
+abschalten.
+
+Solange der Mod privat ist, startet er nur bei Leuten auf deiner Whitelist:
+KSL-Menü, Devtools, den Mod öffnen, dort die SteamID64 eintragen. Oder du stellst
+den Mod dort auf öffentlich.
+
+
+EIGENE 3D-SCHILDER
+
+1. Im Menü "3D-Modelle" auf "Mein Kennzeichen als 3D-Datei" drücken. Du
+   bekommst einen Ordner mit OBJ-Datei und Bild als Vorlage.
+2. In Blender oder einem anderen 3D-Programm ändern oder etwas Neues bauen. Als
+   OBJ exportieren, Einheit Meter, die Vorderseite zeigt in der Datei nach +Z.
+3. Für jedes Modell einen eigenen Unterordner anlegen, OBJ, MTL und Bild hinein,
+   "Neu einlesen" drücken und auswählen. Der Ordnername ist der Modellname.
+Liegen OBJ-Dateien noch lose im Ordner, bringt "In Ordner sortieren" sie mit
+MTL-Datei und Bild in eigene Unterordner.
+
+Eigene Halter gehen genauso, im Ordner "Kennzeichenhalter". Eine Vorlage
+speichert der Knopf auf der Seite "Halter".
+
+Halter nehmen neben dem Bild auch weitere Texturen (PNG oder JPG). Der Mod findet
+sie über die MTL-Datei oder am Ende des Dateinamens:
+  Halter_Diffuse.png     Farbe, auch _Albedo, _BaseColor, _Color
+  Halter_Normal.png      Oberfläche (OpenGL). Mit _NormalDX am Ende: DirectX.
+  Halter_Metallic.png    weiß ist Chrom, auch _Specular, _Chrom, _Reflection
+  Halter_Roughness.png   schwarz glänzt, weiß ist matt
+  Halter_Gloss.png       umgekehrt: weiß glänzt
+Ohne diese Bilder gelten Glanz und Metall aus der MTL-Datei, so wie du sie in
+Blender eingestellt hast. "Selbstleuchtend" schaltet diese Texturen ab, und die
+3D-Ansicht im Fenster zeigt davon nur das Farbbild.
+
+Das Bild (PNG oder JPG) nimmt der Mod aus der MTL-Datei, die Blender beim Export
+dazulegt. Heißt ein Bild wie die OBJ-Datei, gilt dieses. Ohne Bild kommt dein
+gewähltes Kennzeichen drauf. Pro Modell geht ein Bild, höchstens 200.000
+Dreiecke. FBX, GLB und STL liest der Mod nicht.
+
+
+GUT ZU WISSEN
+
+- Eigene 3D-Modelle und Halter schickt der Mod nicht mit. Ein Mitspieler sieht dein Modell,
+  wenn er dieselben Dateien mit demselben Namen in seinem Ordner hat, sonst das
+  normale Schild mit deinem Kennzeichen.
+- Sehen die Schilder zu dunkel aus: "Selbstleuchtend" einschalten.
+- Orte mit [alt] werden nicht mehr vergeben. Die Lotterie zieht sie nicht.
+- Auf der Stempelplakette steht das Wappen des Bundeslands und der Ort. Nummer
+  und Code einer echten Plakette fehlen absichtlich.
+- Bundeswehr und die russischen Sonderschilder gibt es im Mod nur einzeilig.
+- Preise Russland: geschätzt nach Anzeigen, meist von 2026, Kurs vom 29.12.2026.
+- Welche Serie zu welcher Behörde gehört, stammt aus Presseartikeln. Eine
+  amtliche Liste gibt es nicht. Die Tabelle steht in Resources\serien_ru.txt,
+  du kannst sie ergänzen und neu bauen.
+- Die Übersetzungen stehen in Resources\sprachen.txt.
+- Preise Deutschland: Gebühren und Schilder, zusammen etwa 48 Euro für jedes
+  Kennzeichen. Der "Liebhaberwert" ist ausgedacht, dort gibt es keinen Handel.
+- Die Aufteilung unten auf dem russischen Schild 290 x 170 ist nachempfunden,
+  dafür lag keine Maßzeichnung vor.
+
+
+QUELLEN
+
+Deutsche Schrift: FE-Schrift, nachgezeichnet nach den Schriftmustern der
+Fahrzeug-Zulassungsverordnung, Anlage 4 (amtliches Werk). Maße ebenfalls daher,
+auch für das Schild der Bundeswehr (Schrift DIN 1451).
+Landeswappen: nach den Landesflaggen von Wikimedia Commons (amtliche Wappen,
+gemeinfrei), über github.com/amckenna41/iso3166-flags. Einige sind aus Teilen
+davon vereinfacht nachgezeichnet. Aufbau der Plakette: FZV Anlage 5.
+Besondere russische Serien und ihre Preise: zr.ru, allcarz.ru, fontanka.ru,
+msk1.ru, autonomera77.ru, gosnomeru.com.
+US-Schriften: Nummern wie in Kalifornien und Texas selbst gezeichnet, nach dem
+Aussehen der echten Schilder. Staatsnamen: Barlow, Besley, Archivo Black und
+Marck Script, SIL Open Font License 1.1 (Resources\schrift_us_lizenz.txt).
+Hintergründe und Farben der US-Schilder sind nachempfunden, nicht abgezeichnet. Maße: TxDMV License Plate
+Specifications. Aufbau der Nummern: Wikipedia. Gebühren: dmv.ca.gov, MyPlates.
+Russische Schrift: github.com/stanlapru/rus-carplates-font, Do What You Want
+Public License.
+Gesperrte Kombinationen: Wikipedia, dortmund.de, service.berlin.de,
+stadt-koeln.de, alexander-wallasch.de, Stand Dezember 2026.
+Deutsche Ortsliste: github.com/openpotato/kfz-kennzeichen (KBA-Daten), Lizenz
+ODbL 1.0. Die abgeleiteten Dateien orte_de.txt, behoerden_de.txt und
+diplomaten_de.txt in Resources stehen unter derselben Lizenz.
+Russische Codes: brobank.ru und finuslugi.ru, Stand 2026.
+Russische Preise: 777nomera.ru und numpl.ru, Stand 2026.
